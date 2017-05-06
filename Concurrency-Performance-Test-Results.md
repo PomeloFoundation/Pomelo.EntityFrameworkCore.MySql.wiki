@@ -6,7 +6,7 @@
 | Methodology | Run 3 iterations of each test and take the fastest time. Max Pool Size=1000 |
 | Hardware | Intel i5-6600K (4 cores), 32GB RAM |
 | MySQL Version | 5.7.18 |
-| Test Script Commit | [e18175f3585969c15de3838c8d0967c9bf5e7afc](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/blob/e18175f3585969c15de3838c8d0967c9bf5e7afc/test/Pomelo.EntityFrameworkCore.MySql.PerfTests/Commands/TestPerformanceCommand.cs) |
+| Test Script Commit | [e18175f3](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/blob/e18175f3585969c15de3838c8d0967c9bf5e7afc/test/Pomelo.EntityFrameworkCore.MySql.PerfTests/Commands/TestPerformanceCommand.cs) |
 | Pomelo.EntityFrameworkCore.MySql Version | 1.1.2 |
 | SapientGuardian.EntityFrameworkCore.MySql Version | 7.1.23 |
 
