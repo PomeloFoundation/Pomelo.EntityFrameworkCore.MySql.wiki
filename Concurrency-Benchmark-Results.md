@@ -27,7 +27,7 @@ All test values are in Seconds.
 <tr><td>100x Select</td><td>0.281</td><td>0.266</td><td>-5.47%</td><td>2.40</td><td>3.96</td><td>64.92%</td><td>19.69</td><td>27.90</td><td>41.68%</td></tr>
 <tr><td>1x Sleep</td><td>0.006</td><td>0.017</td><td>201.49%</td><td>0.03</td><td>0.23</td><td>663.83%</td><td>0.23</td><td>2.49</td><td>974.90%</td></tr>
 <tr><td>10x Sleep</td><td>0.046</td><td>0.214</td><td>366.85%</td><td>0.16</td><td>2.37</td><td>1414.69%</td><td>1.24</td><td>18.83</td><td>1422.89%</td></tr>
-<tr><td>100x Sleep</td><td>0.385</td><td>2.311</td><td>499.64%</td><td>1.27</td><td>18.31</td><td>1344.41%</td><td>15.09</td><td></td><td></td></tr>
+<tr><td>100x Sleep</td><td>0.385</td><td>2.311</td><td>499.64%</td><td>1.27</td><td>18.31</td><td>1344.41%</td><td>15.09</td><td>234.60</td><td>1454.89%</td></tr>
 </table>
 
 ## Discussion
