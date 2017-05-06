@@ -1,7 +1,13 @@
-Date: May 6, 2017
-Methodology: Run 3 iterations of each test and take the fastest time
-Pomelo.EntityFrameworkCore.MySql Version: 1.1.2
-SapientGuardian.EntityFrameworkCore.MySql Version: 7.1.23
+## Test Information
+
+| Description | Value |
+|---|---|
+| Date | May 6, 2017 |
+| Methodology | Run 3 iterations of each test and take the fastest time |
+| Pomelo.EntityFrameworkCore.MySql Version | 1.1.2 |
+| SapientGuardian.EntityFrameworkCore.MySql Version | 7.1.23 |
 
 Note: Could not get MySql.Data.EntityFrameworkCore 7.0.7-m61 to work with tests.  Hit exceptions when trying to run tests.  It has been omitted from the results.
+
+## Results
 
