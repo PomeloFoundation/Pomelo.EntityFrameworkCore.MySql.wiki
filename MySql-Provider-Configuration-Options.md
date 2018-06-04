@@ -5,14 +5,14 @@ Since 2.1.0.  Informs the provider of the capabilities of the MySQL server.  If 
 Default: latest version of MySQL Server
 
 ```csharp
-                services.AddDbContext<AppDb>(
-                    options => options.UseMySql(connection,
-                        mysqlOptions =>
-                        {
-                            mysqlOptions
-                                .ServerVersion(new Version(5, 7, 17), ServerType.MySql);
-                        }
-                ));
+services.AddDbContext<AppDb>(
+    options => options.UseMySql(connection,
+        mysqlOptions =>
+        {
+            mysqlOptions
+                .ServerVersion(new Version(5, 7, 17), ServerType.MySql);
+        }
+));
 ```
 
 ## CharSetBehavior, AnsiCharSet, UnicodeCharSet
@@ -24,14 +24,14 @@ Default: if string columns are marked as ANSI strings, they will be created with
 Example:
 
 ```csharp
-                services.AddDbContext<AppDb>(
-                    options => options.UseMySql(connection,
-                        mysqlOptions =>
-                        {
-                            mysqlOptions
-                                .CharSetBehavior(CharSetBehavior.AppendToAllColumns)
-                                .AnsiCharSet(CharSet.Latin1)
-                                .UnicodeCharSet(CharSet.Utf8mb4);
-                        }
-                ));
+services.AddDbContext<AppDb>(
+    options => options.UseMySql(connection,
+        mysqlOptions =>
+        {
+            mysqlOptions
+                .CharSetBehavior(CharSetBehavior.AppendToAllColumns)
+                .AnsiCharSet(CharSet.Latin1)
+                .UnicodeCharSet(CharSet.Utf8mb4);
+        }
+));
 ```
