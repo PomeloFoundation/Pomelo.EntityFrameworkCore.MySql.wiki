@@ -1,3 +1,7 @@
+## Connection String Options
+
+We use [MySqlConnector](https://mysqlconnector.net/) underneath for all communication between Pomelo.EntityFrameworkCore and MySQL. For a complete list of all connection string options, see [MySQL .NET Connection String Options](https://mysqlconnector.net/connection-options/).
+
 ## ServerVersion
 
 Since 2.1.0.  Informs the provider of the capabilities of the MySQL server.  If you are using an older version such as MySQL 5.5, you will want to specify this option.
