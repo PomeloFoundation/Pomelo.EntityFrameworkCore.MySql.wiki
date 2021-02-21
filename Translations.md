@@ -75,6 +75,7 @@ Math.Truncate(d)        | [TRUNCATE(X,D)](https://dev.mysql.com/doc/refman/8.0/e
 EF.Functions.Like(matchExpression, pattern)                   | [expr LIKE pat [ESCAPE 'escape_char']](https://dev.mysql.com/doc/refman/8.0/en/string-comparison-functions.html#operator_like)
 EF.Functions.Like(matchExpression, pattern, escapeCharacter)  | [expr LIKE pat [ESCAPE 'escape_char']](https://dev.mysql.com/doc/refman/8.0/en/string-comparison-functions.html#operator_like)
 string.IsNullOrWhiteSpace(value)                              | [ISNULL(expr)](https://dev.mysql.com/doc/refman/8.0/en/comparison-operators.html#function_isnull), [TRIM([remstr FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
+string.Concat(value1, value2, ...)                            | [CONCAT(str1,str2,...)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_concat)
 stringValue.Contains(value)                                   | [expr LIKE pat [ESCAPE 'escape_char']](https://dev.mysql.com/doc/refman/8.0/en/string-comparison-functions.html#operator_like), [LOCATE(substr,str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_locate)
 stringValue.EndsWith(value)                                   | [expr LIKE pat [ESCAPE 'escape_char']](https://dev.mysql.com/doc/refman/8.0/en/string-comparison-functions.html#operator_like), [RIGHT(str,len)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_right)
 stringValue.FirstOrDefault()                                  | [SUBSTRING(str,pos,len)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring)
@@ -92,10 +93,10 @@ stringValue.ToLower()                                         | [LOWER(str)](htt
 stringValue.ToUpper()                                         | [UPPER(str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_upper)
 stringValue.Trim()                                            | [TRIM([remstr FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
 stringValue.Trim(trimChar)                                    | [TRIM([remstr FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
-stringValue.TrimEnd()                                         | [TRIM([{BOTH | LEADING | TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
-stringValue.TrimEnd(trimChar)                                 | [TRIM([{BOTH | LEADING | TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
-stringValue.TrimStart()                                       | [TRIM([{BOTH | LEADING | TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
-stringValue.TrimStart(trimChar)                               | [TRIM([{BOTH | LEADING | TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
+stringValue.TrimEnd()                                         | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
+stringValue.TrimEnd(trimChar)                                 | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
+stringValue.TrimStart()                                       | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
+stringValue.TrimStart(trimChar)                               | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
 Regex.IsMatch(stringValue, "^A+")                             | [expr REGEXP pat](https://dev.mysql.com/doc/refman/8.0/en/regexp.html#operator_regexp)
 
 ## Miscellaneous functions
