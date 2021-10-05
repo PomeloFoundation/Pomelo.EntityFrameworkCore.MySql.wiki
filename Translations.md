@@ -1,8 +1,6 @@
-# Translations
-
 Entity Framework Core allows providers to translate query expressions to SQL for database evaluation. For example, MySQL supports [regular expression operations](https://dev.mysql.com/doc/refman/8.0/en/regexp.html), and the MySQL EF Core provider automatically translates .NET's [`Regex.IsMatch`](https://docs.microsoft.com/dotnet/api/system.text.regularexpressions.regex.ismatch) to use this feature. Since evaluation happens at the server, table data doesn't need to be transferred to the client (saving bandwidth), and in some cases indexes can be used to speed things up. The same C# code on other providers will trigger client evaluation.
 
-## Date and time functions
+# Date and time functions
 
 .NET                           | SQL
 ------------------------------ | ---
@@ -30,7 +28,7 @@ TimeSpan.Minutes               | [EXTRACT(MINUTE FROM date)](https://dev.mysql.c
 TimeSpan.Seconds               | [EXTRACT(SECOND FROM date)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_extract)
 TimeSpan.Milliseconds          | [EXTRACT(MICROSECOND FROM date)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_extract)
 
-## DateDiff functions
+# DateDiff functions
 
 .NET                                                  | SQL
 ------------------------------------------------------| ---
@@ -42,10 +40,12 @@ EF.Functions.DateDiffMinute(startDate, endDate)       | [TIMESTAMPDIFF(MINUTE,da
 EF.Functions.DateDiffSecond(startDate, endDate)       | [TIMESTAMPDIFF(SECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffMicrosecond(startDate, endDate)  | [TIMESTAMPDIFF(MICROSECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 
-## Numeric functions
+# Numeric functions
 
 .NET                    | SQL
 ----------------------- | --------------------
+EF.Functions.Degrees(radians) | [DEGREES(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_degrees)
+EF.Functions.Radians(degrees) | [RADIANS(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_radians)
 Math.Abs(value)         | [ABS(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_abs)
 Math.Acos(d)            | [ACOS(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_acos)
 Math.Asin(d)            | [ASIN(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_asin)
@@ -68,7 +68,7 @@ Math.Sqrt(d)            | [SQRT(X)](https://dev.mysql.com/doc/refman/8.0/en/math
 Math.Tan(a)             | [TAN(X)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_tan)
 Math.Truncate(d)        | [TRUNCATE(X,D)](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_truncate)
 
-## String functions
+# String functions
 
 .NET                                                          | SQL
 ------------------------------------------------------------- | ---
@@ -99,7 +99,7 @@ stringValue.TrimStart()                                       | [TRIM([{BOTH \| 
 stringValue.TrimStart(trimChar)                               | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
 Regex.IsMatch(stringValue, "^A+")                             | [expr REGEXP pat](https://dev.mysql.com/doc/refman/8.0/en/regexp.html#operator_regexp)
 
-## Miscellaneous functions
+# Miscellaneous functions
 
 .NET                                     | SQL
 ---------------------------------------- | --------------------
