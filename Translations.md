@@ -80,6 +80,7 @@ stringValue.Contains(value)                                   | [expr LIKE pat [
 stringValue.EndsWith(value)                                   | [expr LIKE pat [ESCAPE 'escape_char']](https://dev.mysql.com/doc/refman/8.0/en/string-comparison-functions.html#operator_like), [RIGHT(str,len)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_right)
 stringValue.FirstOrDefault()                                  | [SUBSTRING(str,pos,len)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring)
 stringValue.IndexOf(value)                                    | [LOCATE(substr,str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_locate)
+stringValue.IndexOf(value, startIndex)                                    | [LOCATE(substr,str,pos)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_locate)
 stringValue.LastOrDefault()                                   | [SUBSTRING(str,pos,len)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring), [CHAR_LENGTH(str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_char-length)
 stringValue.Length                                            | [CHAR_LENGTH(str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_char-length)
 stringValue.PadLeft(length)                                   | [LPAD(str,len,padstr)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_lpad)
