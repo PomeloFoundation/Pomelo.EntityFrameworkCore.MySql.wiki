@@ -4,6 +4,7 @@ Welcome to the Pomelo.EntityFrameworkCore.MySql wiki!
 
 | Version | Author  |
 |---------|---------|
+| 8.x     | [@yukozh](https://github.com/yukozh) |
 | 7.x     | [@lauxjpn](https://github.com/lauxjpn) |
 | 6.x     | [@lauxjpn](https://github.com/lauxjpn) |
 | 5.x     | [@lauxjpn](https://github.com/lauxjpn) |
