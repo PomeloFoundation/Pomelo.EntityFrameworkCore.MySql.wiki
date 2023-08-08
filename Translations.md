@@ -103,7 +103,7 @@ Regex.IsMatch(stringValue, "^A+")                             | [expr REGEXP pat
 # Blob functions
 .NET                                     | SQL
 ---------------------------------------- | --------------------
-bytesArray.ElementAt                     | [ASCII(SUBSTRING(str, start, extract))](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring)
+bytesArray.ElementAt(index)              | [ASCII(SUBSTRING(str, start, extract))](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring)
 
 # Miscellaneous functions
 
