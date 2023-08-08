@@ -100,6 +100,11 @@ stringValue.TrimStart()                                       | [TRIM([{BOTH \| 
 stringValue.TrimStart(trimChar)                               | [TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str)](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_trim)
 Regex.IsMatch(stringValue, "^A+")                             | [expr REGEXP pat](https://dev.mysql.com/doc/refman/8.0/en/regexp.html#operator_regexp)
 
+# Blob functions
+.NET                                     | SQL
+---------------------------------------- | --------------------
+bytesArray.ElementAt                     | [ASCII(SUBSTRING(str, start, extract))](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_substring)
+
 # Miscellaneous functions
 
 .NET                                     | SQL
