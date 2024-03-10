@@ -75,12 +75,17 @@ TimeOnly.Seconds                        | [EXTRACT(SECOND FROM date)](https://de
 .NET                                                  | SQL
 ------------------------------------------------------| ---
 EF.Functions.DateDiffYear(startDate, endDate)         | [TIMESTAMPDIFF(YEAR,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
+EF.Functions.DateDiffQuarter(startDate, endDate)      | [TIMESTAMPDIFF(QUARTER,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffMonth(startDate, endDate)        | [TIMESTAMPDIFF(MONTH,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
+EF.Functions.DateDiffWeek(startDate, endDate)         | [TIMESTAMPDIFF(WEEK,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffDay(startDate, endDate)          | [TIMESTAMPDIFF(DAY,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffHour(startDate, endDate)         | [TIMESTAMPDIFF(HOUR,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffMinute(startDate, endDate)       | [TIMESTAMPDIFF(MINUTE,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
 EF.Functions.DateDiffSecond(startDate, endDate)       | [TIMESTAMPDIFF(SECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
+EF.Functions.DateDiffMillisecond(startDate, endDate)  | [TIMESTAMPDIFF(MICROSECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff) DIV 1000
 EF.Functions.DateDiffMicrosecond(startDate, endDate)  | [TIMESTAMPDIFF(MICROSECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff)
+EF.Functions.DateDiffTick(startDate, endDate)         | [TIMESTAMPDIFF(MICROSECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff) * 10
+EF.Functions.DateDiffNanosecond(startDate, endDate)   | [TIMESTAMPDIFF(MICROSECOND,datetime_expr1,datetime_expr2)](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_timestampdiff) * 1000
 
 # Numeric functions
 
